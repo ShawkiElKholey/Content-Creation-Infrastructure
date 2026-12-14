@@ -1,0 +1,38 @@
+# ملفات ميديا كبيرة: متترفعش على GitHub
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.ogg
+
+# موديلات الذكاء الاصطناعي
+*.onnx
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+models/
+
+# مخرجات المشاريع
+projects/*/output/
+projects/*/audio/*.wav
+projects/*/audio/*.mp3
+projects/*/images/*.jpg
+projects/*/images/*.png
+
+# بايثون
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# نظام
+.DS_Store
+Thumbs.db
